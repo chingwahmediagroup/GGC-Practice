@@ -604,12 +604,12 @@ local function on_element(name, element)
 			-- moment he is up, and the code has to be in before that pickup ends, so the best revive is
 			-- the revive length + the pickup length - the time from lasers off to the code.
 			local code_t = t - S.drop_t
-			-- 2026-11-15 (Jayden): a penalty for ping and blue's reaction time comes off the top.
-			local revive = 3 + 4 - code_t - 0.5
+			-- 2026-11-15 (Jayden): a penalty for ping and blue's reaction time came off the top; 0 s since 2026-12-30.
+			local revive = 3 + 4 - code_t - 0
 			if revive > 0 then
-				say(string.format("this keypad attempt could allow for a %.2fs revive (%gs penalty for ping and reaction time)", math.floor(revive * 100 + 0.000001) / 100, 0.5))
+				say(string.format("this keypad attempt could allow for a %.2fs revive", math.floor(revive * 100 + 0.000001) / 100))
 			else
-				say(string.format("this keypad attempt took %.2fs, too slow for a revive during the hack (%gs penalty for ping and reaction time)", code_t, 0.5))
+				say(string.format("this keypad attempt took %.2fs, too slow for a revive during the hack", code_t))
 			end
 		end
 		reset_timers()
