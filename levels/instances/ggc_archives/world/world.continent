@@ -1,0 +1,738 @@
+<generic_scriptdata type="table">
+    <entry key="statics" type="table">
+        <entry index="1" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_001" />
+                <entry key="position" type="vector3" value="525 -2175 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100107" />
+            </entry>
+        </entry>
+        <entry index="2" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_002" />
+                <entry key="position" type="vector3" value="525 -2275 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100140" />
+            </entry>
+        </entry>
+        <entry index="3" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_003" />
+                <entry key="position" type="vector3" value="-100 -2025 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.00000101328" />
+                <entry key="unit_id" type="number" value="100147" />
+            </entry>
+        </entry>
+        <entry index="4" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_004" />
+                <entry key="position" type="vector3" value="547 -1725 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.0000000596047" />
+                <entry key="unit_id" type="number" value="100148" />
+            </entry>
+        </entry>
+        <entry index="5" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_005" />
+                <entry key="position" type="vector3" value="525 -2925 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100149" />
+            </entry>
+        </entry>
+        <entry index="6" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_006" />
+                <entry key="position" type="vector3" value="525 -2825 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100150" />
+            </entry>
+        </entry>
+        <entry index="7" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_007" />
+                <entry key="position" type="vector3" value="-350 -2800 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100151" />
+            </entry>
+        </entry>
+        <entry index="8" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_009" />
+                <entry key="position" type="vector3" value="-350 -2500 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100153" />
+            </entry>
+        </entry>
+        <entry index="9" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_010" />
+                <entry key="position" type="vector3" value="0.0000228882 -2800 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000089407 -1" />
+                <entry key="unit_id" type="number" value="100157" />
+            </entry>
+        </entry>
+        <entry index="10" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_011" />
+                <entry key="position" type="vector3" value="-350 -2200 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100158" />
+            </entry>
+        </entry>
+        <entry index="11" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_012" />
+                <entry key="position" type="vector3" value="-0.0000104308 -2025 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.0000000298023 -1" />
+                <entry key="unit_id" type="number" value="100161" />
+            </entry>
+        </entry>
+        <entry index="12" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_blueprints/cas_int_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_blueprints_013" />
+                <entry key="position" type="vector3" value="-100 -2800 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.000000417233" />
+                <entry key="unit_id" type="number" value="100162" />
+            </entry>
+        </entry>
+        <entry index="13" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_001" />
+                <entry key="position" type="vector3" value="375 -2225 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100185" />
+            </entry>
+        </entry>
+        <entry index="14" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_001" />
+                <entry key="position" type="vector3" value="375 -2225 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100186" />
+            </entry>
+        </entry>
+        <entry index="15" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_002" />
+                <entry key="position" type="vector3" value="675 -2225 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0" />
+                <entry key="unit_id" type="number" value="100007" />
+            </entry>
+        </entry>
+        <entry index="16" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_002" />
+                <entry key="position" type="vector3" value="675 -2225 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0" />
+                <entry key="unit_id" type="number" value="100012" />
+            </entry>
+        </entry>
+        <entry index="17" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_003" />
+                <entry key="position" type="vector3" value="-49.9999 -2175 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100028" />
+            </entry>
+        </entry>
+        <entry index="18" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_003" />
+                <entry key="position" type="vector3" value="675 -2525 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0" />
+                <entry key="unit_id" type="number" value="100055" />
+            </entry>
+        </entry>
+        <entry index="19" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_004" />
+                <entry key="position" type="vector3" value="600 -1875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100056" />
+            </entry>
+        </entry>
+        <entry index="20" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_004" />
+                <entry key="position" type="vector3" value="375 -2525 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000268221 -1" />
+                <entry key="unit_id" type="number" value="100058" />
+            </entry>
+        </entry>
+        <entry index="21" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_005" />
+                <entry key="position" type="vector3" value="675 -2875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0" />
+                <entry key="unit_id" type="number" value="100078" />
+            </entry>
+        </entry>
+        <entry index="22" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_005" />
+                <entry key="position" type="vector3" value="675 -2875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0" />
+                <entry key="unit_id" type="number" value="100079" />
+            </entry>
+        </entry>
+        <entry index="23" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_006" />
+                <entry key="position" type="vector3" value="375 -2875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100080" />
+            </entry>
+        </entry>
+        <entry index="24" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_006" />
+                <entry key="position" type="vector3" value="375 -2875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100088" />
+            </entry>
+        </entry>
+        <entry index="25" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_007" />
+                <entry key="position" type="vector3" value="-400 -2650 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100106" />
+            </entry>
+        </entry>
+        <entry index="26" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_007" />
+                <entry key="position" type="vector3" value="-400 -2650 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100108" />
+            </entry>
+        </entry>
+        <entry index="27" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_008" />
+                <entry key="position" type="vector3" value="-400 -2350 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100121" />
+            </entry>
+        </entry>
+        <entry index="28" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_008" />
+                <entry key="position" type="vector3" value="-400 -2350 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100122" />
+            </entry>
+        </entry>
+        <entry index="29" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_009" />
+                <entry key="position" type="vector3" value="-400 -2050 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100123" />
+            </entry>
+        </entry>
+        <entry index="30" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_009" />
+                <entry key="position" type="vector3" value="-400 -2050 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100124" />
+            </entry>
+        </entry>
+        <entry index="31" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_010" />
+                <entry key="position" type="vector3" value="-50 -2650 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100109" />
+            </entry>
+        </entry>
+        <entry index="32" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_011" />
+                <entry key="position" type="vector3" value="-50 -2950 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100110" />
+            </entry>
+        </entry>
+        <entry index="33" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_010" />
+                <entry key="position" type="vector3" value="-50 -2650 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100111" />
+            </entry>
+        </entry>
+        <entry index="34" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_011" />
+                <entry key="position" type="vector3" value="-50 -2175 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100112" />
+            </entry>
+        </entry>
+        <entry index="35" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_registrars" />
+                <entry key="name_id" type="string" value="cas_archive_registrars_012" />
+                <entry key="position" type="vector3" value="-50 -1875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100113" />
+            </entry>
+        </entry>
+        <entry index="36" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_012" />
+                <entry key="position" type="vector3" value="-50 -2950 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100114" />
+            </entry>
+        </entry>
+        <entry index="37" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_013" />
+                <entry key="position" type="vector3" value="-50 -2650 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100115" />
+            </entry>
+        </entry>
+        <entry index="38" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_015" />
+                <entry key="position" type="vector3" value="-50.0001 -1875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100117" />
+            </entry>
+        </entry>
+        <entry index="39" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_016" />
+                <entry key="position" type="vector3" value="-50.0001 -2350 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100116" />
+            </entry>
+        </entry>
+        <entry index="40" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="state_door_open" />
+                <entry key="name" type="string" value="units/payday2/equipment/gen_interactable_door_wooden_a/gen_interactable_door_wooden_a" />
+                <entry key="name_id" type="string" value="gen_interactable_door_wooden_a_001" />
+                <entry key="position" type="vector3" value="50 -1500 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100069" />
+            </entry>
+        </entry>
+        <entry index="41" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_001" />
+                <entry key="position" type="vector3" value="-147 -610 -198" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100248" />
+            </entry>
+        </entry>
+        <entry index="42" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_002" />
+                <entry key="position" type="vector3" value="-26 -1445 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100166" />
+            </entry>
+        </entry>
+        <entry index="43" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_003" />
+                <entry key="position" type="vector3" value="229 -1445 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.0000000298023 -1" />
+                <entry key="unit_id" type="number" value="100250" />
+            </entry>
+        </entry>
+        <entry index="44" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_004" />
+                <entry key="position" type="vector3" value="277 -1536 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.0000000298023 -1" />
+                <entry key="unit_id" type="number" value="100251" />
+            </entry>
+        </entry>
+        <entry index="45" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_005" />
+                <entry key="position" type="vector3" value="-319 -1536 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100252" />
+            </entry>
+        </entry>
+        <entry index="46" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_006" />
+                <entry key="position" type="vector3" value="334 -610 -198" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100175" />
+            </entry>
+        </entry>
+        <entry index="47" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_archive_shelf/cas_archive_shelf" />
+                <entry key="name_id" type="string" value="cas_archive_shelf_014" />
+                <entry key="position" type="vector3" value="600 -1875 -399.065" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100257" />
+            </entry>
+        </entry>
+        <entry index="48" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_hotel_cart_cleaning/cas_prop_hotel_cart_cleaning" />
+                <entry key="name_id" type="string" value="cas_prop_hotel_cart_cleaning_001" />
+                <entry key="position" type="vector3" value="400 -1700 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100265" />
+            </entry>
+        </entry>
+        <entry index="49" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_cashier_cart/cas_prop_cashier_cart" />
+                <entry key="name_id" type="string" value="cas_prop_cashier_cart_001" />
+                <entry key="position" type="vector3" value="175 -2225 -400" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100266" />
+            </entry>
+        </entry>
+        <entry index="50" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_nav_splitter/dev_nav_splitter_4x3m" />
+                <entry key="name_id" type="string" value="dev_nav_splitter_4x3m_001" />
+                <entry key="position" type="vector3" value="197 -600 -221" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100341" />
+            </entry>
+        </entry>
+        <entry index="51" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_nav_splitter/dev_nav_splitter_4x3m" />
+                <entry key="name_id" type="string" value="dev_nav_splitter_4x3m_002" />
+                <entry key="position" type="vector3" value="402 -600 -221" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100342" />
+            </entry>
+        </entry>
+        <entry index="52" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_nav_splitter/dev_nav_splitter_4x3m" />
+                <entry key="name_id" type="string" value="dev_nav_splitter_4x3m_003" />
+                <entry key="position" type="vector3" value="304 -908 -403" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100343" />
+            </entry>
+        </entry>
+        <entry index="53" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/architecture/cas_archives_01/cas_archives_01" />
+                <entry key="name_id" type="string" value="cas_archives_01_001" />
+                <entry key="position" type="vector3" value="50 -25 0" />
+                <entry key="rotation" type="quaternion" value="-0.707107 0 0 -0.707107" />
+                <entry key="unit_id" type="number" value="100001" />
+            </entry>
+        </entry>
+        <entry index="54" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_lobby_sign_hanging_wall/cas_prop_lobby_sign_wall" />
+                <entry key="name_id" type="string" value="cas_prop_lobby_sign_wall_001" />
+                <entry key="position" type="vector3" value="98.999 -2.0005 231.001" />
+                <entry key="rotation" type="quaternion" value="-0.000000208616 0.000000119209 1 -0.0000000000000106581" />
+                <entry key="unit_id" type="number" value="100002" />
+            </entry>
+        </entry>
+        <entry index="55" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_nav_splitter/dev_nav_splitter_4x3m" />
+                <entry key="name_id" type="string" value="dev_nav_splitter_4x3m_004" />
+                <entry key="position" type="vector3" value="275 -1500 -398.52" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100003" />
+            </entry>
+        </entry>
+        <entry index="56" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="disable_on_ai_graph" type="boolean" value="true" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_door_blocker/dev_door_blocker_1x2x3" />
+                <entry key="name_id" type="string" value="dev_door_blocker_1x2x3_001" />
+                <entry key="position" type="vector3" value="200 -1550 -395.585" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100004" />
+            </entry>
+        </entry>
+        <entry index="57" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_001" />
+                <entry key="position" type="vector3" value="525 -2175 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100005" />
+            </entry>
+        </entry>
+        <entry index="58" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_002" />
+                <entry key="position" type="vector3" value="525 -2275 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100006" />
+            </entry>
+        </entry>
+        <entry index="59" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_003" />
+                <entry key="position" type="vector3" value="547 -1725 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.0000000596047" />
+                <entry key="unit_id" type="number" value="100008" />
+            </entry>
+        </entry>
+        <entry index="60" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_004" />
+                <entry key="position" type="vector3" value="525 -2825 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100009" />
+            </entry>
+        </entry>
+        <entry index="61" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_005" />
+                <entry key="position" type="vector3" value="525 -2925 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100010" />
+            </entry>
+        </entry>
+        <entry index="62" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_006" />
+                <entry key="position" type="vector3" value="0 -2800 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000089407 -1" />
+                <entry key="unit_id" type="number" value="100011" />
+            </entry>
+        </entry>
+        <entry index="63" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_007" />
+                <entry key="position" type="vector3" value="-100 -2800 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.000000417233" />
+                <entry key="unit_id" type="number" value="100013" />
+            </entry>
+        </entry>
+        <entry index="64" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_008" />
+                <entry key="position" type="vector3" value="-350 -2800 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100014" />
+            </entry>
+        </entry>
+        <entry index="65" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_009" />
+                <entry key="position" type="vector3" value="-350 -2500 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100015" />
+            </entry>
+        </entry>
+        <entry index="66" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_010" />
+                <entry key="position" type="vector3" value="-350 -2200 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100016" />
+            </entry>
+        </entry>
+        <entry index="67" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_011" />
+                <entry key="position" type="vector3" value="-100 -2025 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.00000101328" />
+                <entry key="unit_id" type="number" value="100017" />
+            </entry>
+        </entry>
+        <entry index="68" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/dev/cas_int_give_blueprints/cas_int_give_blueprints" />
+                <entry key="name_id" type="string" value="cas_int_give_blueprints_012" />
+                <entry key="position" type="vector3" value="0 -2025 -275" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.0000000298023 -1" />
+                <entry key="unit_id" type="number" value="100018" />
+            </entry>
+        </entry>
+        <entry index="69" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="editable_gui" type="table">
+                    <entry key="align" type="string" value="left" />
+                    <entry key="alpha" type="number" value="1" />
+                    <entry key="blend_mode" type="string" value="normal" />
+                    <entry key="font" type="string" value="fonts/font_caslon" />
+                    <entry key="font_color" type="vector3" value="1 1 1" />
+                    <entry key="font_size" type="number" value="0.88" />
+                    <entry key="render_template" type="string" value="diffuse_vc_decal" />
+                    <entry key="shape" type="table">
+                        <entry index="1" type="number" value="0" />
+                        <entry index="2" type="number" value="0" />
+                        <entry index="3" type="number" value="1" />
+                        <entry index="4" type="number" value="1" />
+                    </entry>
+                    <entry key="text" type="string" value="ARCHIVES" />
+                    <entry key="vertical" type="string" value="center" />
+                    <entry key="word_wrap" type="boolean" value="false" />
+                    <entry key="wrap" type="boolean" value="false" />
+                </entry>
+                <entry key="name" type="string" value="units/pd2_dlc_arena/props/editable_text_caslon/editable_text_caslon" />
+                <entry key="name_id" type="string" value="editable_text_caslon_001" />
+                <entry key="position" type="vector3" value="148.999 8.9995 246.001" />
+                <entry key="rotation" type="quaternion" value="-0.000000223517 0.707107 0.707107 -0.0000000447035" />
+                <entry key="unit_id" type="number" value="100035" />
+            </entry>
+        </entry>
+        <entry index="70" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_007" />
+                <entry key="position" type="vector3" value="-60 -167 -34" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100036" />
+            </entry>
+        </entry>
+        <entry index="71" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_008" />
+                <entry key="position" type="vector3" value="257 -167 -34" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100037" />
+            </entry>
+        </entry>
+    </entry>
+    <entry key="values" type="table">
+        <entry key="workviews" type="table" />
+    </entry>
+</generic_scriptdata>

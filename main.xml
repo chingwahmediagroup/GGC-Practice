@@ -1,0 +1,133 @@
+<table min_lib_ver="4.5" name="GGC Keypad Practice">
+	<instance id="ggc_keypad_inst">
+		<packages>
+			<value_node value="levels/instances/unique/kenaz/keypad/world"/>
+			<value_node value="levels/instances/unique/kenaz/keypad/world_sounds"/>
+			<value_node value="levels/instances/unique/kenaz/keypad/world/world"/>
+		</packages>
+	</instance>
+	<instance id="ggc_security_room">
+		<packages>
+			<value_node value="levels/instances/unique/kenaz/security_room/world"/>
+			<value_node value="levels/instances/unique/kenaz/security_room/world_sounds"/>
+			<value_node value="levels/instances/unique/kenaz/security_room/world/world"/>
+		</packages>
+	</instance>
+	<instance id="ggc_vault">
+		<packages>
+			<value_node value="levels/instances/unique/kenaz/vault/world"/>
+			<value_node value="levels/instances/unique/kenaz/vault/world_sounds"/>
+			<value_node value="levels/instances/unique/kenaz/vault/world/world"/>
+		</packages>
+	</instance>
+	<instance id="ggc_archives">
+		<packages>
+			<value_node value="levels/instances/unique/kenaz/archives/world"/>
+			<value_node value="levels/instances/unique/kenaz/archives/world_sounds"/>
+			<value_node value="levels/instances/unique/kenaz/archives/world/world"/>
+		</packages>
+	</instance>
+	<Localization default="english.txt" directory="loc">
+		<loc file="english.txt" language="english"/>
+	</Localization>
+	<level ai_group_type="america" id="ggc_keypad" max_bags="0" team_ai_off="true">
+		<assets/>
+		<outro_event/>
+		<hooks directory="hooks">
+			<hook file="ggc_practice.lua" source_file="lib/managers/missionmanager"/>
+		</hooks>
+		<packages>
+			<value_node value="packages/job_kenaz"/>
+			<value_node value="levels/narratives/dentist/cas/world"/>
+			<value_node value="levels/narratives/dentist/cas/world_sounds"/>
+			<value_node value="levels/narratives/dentist/cas/world/world"/>
+			<value_node value="levels/narratives/dentist/cas/level_art/level_art"/>
+			<value_node value="levels/narratives/dentist/cas/lights_only/lights_only"/>
+			<value_node value="levels/instances/unique/kenaz/toilets/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/sliding_window/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/chopper_incoming/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/skylight_security_barrier/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/drill_powerbox/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/security_room_door/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/slot_machine/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/drill_signal/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/hotelroom_door/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/roulette_table/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/cashier_cabinet/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/metal_detector_01/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/reception_cashier/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/kitchen/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/elevator_openable/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/control_room/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/outside/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/corridors_employee/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/first_floor/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/bottles/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/owners_office/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/gear_case/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/fence_door/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/employee_door/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/weak_floor/world/world"/>
+			<value_node value="levels/instances/unique/kenaz/limo_escape/world/world"/>
+		</packages>
+	</level>
+	<narrative briefing_event="" contact="bain" id="ggc_keypad">
+		<chain>
+			<table level_id="ggc_keypad" type="d" type_id="heist_type_assault"/>
+		</chain>
+		<contract_cost>
+			<value_node value="0"/>
+			<value_node value="0"/>
+			<value_node value="0"/>
+			<value_node value="0"/>
+			<value_node value="0"/>
+			<value_node value="0"/>
+			<value_node value="0"/>
+		</contract_cost>
+		<crimenet_callouts>
+			<value_node value="nothing"/>
+		</crimenet_callouts>
+		<crimenet_videos>
+			<value_node value="cn_branchbank2"/>
+		</crimenet_videos>
+		<debrief_event>
+			<value_node value=""/>
+		</debrief_event>
+		<experience_mul>
+			<value_node value="1"/>
+			<value_node value="1"/>
+			<value_node value="1"/>
+			<value_node value="1"/>
+			<value_node value="3"/>
+			<value_node value="3"/>
+			<value_node value="3"/>
+		</experience_mul>
+		<max_mission_xp>
+			<value_node value="8000"/>
+			<value_node value="8000"/>
+			<value_node value="8000"/>
+			<value_node value="8000"/>
+			<value_node value="8000"/>
+			<value_node value="8000"/>
+			<value_node value="8000"/>
+		</max_mission_xp>
+		<min_mission_xp>
+			<value_node value="2000"/>
+			<value_node value="2000"/>
+			<value_node value="2000"/>
+			<value_node value="2000"/>
+			<value_node value="2000"/>
+			<value_node value="2000"/>
+			<value_node value="2000"/>
+		</min_mission_xp>
+		<payout>
+			<value_node value="6000"/>
+			<value_node value="12000"/>
+			<value_node value="30000"/>
+			<value_node value="50000"/>
+			<value_node value="60000"/>
+			<value_node value="60000"/>
+			<value_node value="60000"/>
+		</payout>
+	</narrative>
+</table>

@@ -1,0 +1,87 @@
+<generic_scriptdata type="table"><entry key="default" type="table"><entry key="activate_on_parsed" type="boolean" value="true" /><entry key="elements" type="table"><entry index="1" type="table"><entry key="class" type="string" value="ElementInstanceInput" /><entry key="editor_name" type="string" value="input_lasers_on" /><entry key="id" type="number" value="100850" /><entry key="module" type="string" value="CoreElementInstance" /><entry key="values" type="table"><entry key="base_delay" type="number" value="0" /><entry key="enabled" type="boolean" value="true" /><entry key="event" type="string" value="lasers_on" /><entry key="execute_on_startup" type="boolean" value="false" /><entry key="on_executed" type="table"><entry index="1" type="table"><entry key="delay" type="number" value="0" /><entry key="id" type="number" value="100853" /></entry></entry><entry key="trigger_times" type="number" value="0" /></entry></entry><entry index="2" type="table"><entry key="class" type="string" value="ElementInstanceInput" /><entry key="editor_name" type="string" value="input_lasers_off" /><entry key="id" type="number" value="100851" /><entry key="module" type="string" value="CoreElementInstance" /><entry key="values" type="table"><entry key="base_delay" type="number" value="0" /><entry key="enabled" type="boolean" value="true" /><entry key="event" type="string" value="lasers_off" /><entry key="execute_on_startup" type="boolean" value="false" /><entry key="on_executed" type="table"><entry index="1" type="table"><entry key="delay" type="number" value="0" /><entry key="id" type="number" value="100854" /></entry></entry><entry key="trigger_times" type="number" value="0" /></entry></entry><entry index="3" type="table"><entry key="class" type="string" value="ElementToggle" /><entry key="editor_name" type="string" value="lasers_on" /><entry key="id" type="number" value="100853" /><entry key="module" type="string" value="CoreElementToggle" /><entry key="values" type="table"><entry key="base_delay" type="number" value="0" /><entry key="elements" type="table"><entry index="1" type="number" value="100057" /></entry><entry key="enabled" type="boolean" value="true" /><entry key="execute_on_startup" type="boolean" value="false" /><entry key="on_executed" type="table" /><entry key="set_trigger_times" type="number" value="1" /><entry key="toggle" type="string" value="on" /><entry key="trigger_times" type="number" value="0" /></entry></entry><entry index="4" type="table"><entry key="class" type="string" value="ElementToggle" /><entry key="editor_name" type="string" value="lasers_off" /><entry key="id" type="number" value="100854" /><entry key="module" type="string" value="CoreElementToggle" /><entry key="values" type="table"><entry key="base_delay" type="number" value="0" /><entry key="elements" type="table"><entry index="1" type="number" value="100057" /></entry><entry key="enabled" type="boolean" value="true" /><entry key="execute_on_startup" type="boolean" value="false" /><entry key="on_executed" type="table" /><entry key="set_trigger_times" type="number" value="-1" /><entry key="toggle" type="string" value="off" /><entry key="trigger_times" type="number" value="0" /></entry></entry><entry index="5" type="table"><entry key="class" type="string" value="MissionScriptElement" /><entry key="editor_name" type="string" value="laser_tripped" /><entry key="id" type="number" value="100855" /><entry key="module" type="string" value="CoreMissionScriptElement" /><entry key="values" type="table"><entry key="base_delay" type="number" value="0" /><entry key="enabled" type="boolean" value="true" /><entry key="execute_on_startup" type="boolean" value="false" /><entry key="on_executed" type="table" /><entry key="trigger_times" type="number" value="0" /></entry></entry><entry index="6" type="table">
+                <entry key="class" type="string" value="ElementLaserTrigger" />
+                <entry key="editor_name" type="string" value="trigger_laser_001" />
+                <entry key="id" type="number" value="100057" />
+                <entry key="values" type="table">
+                    <entry key="base_delay" type="number" value="0" />
+                    <entry key="color" type="string" value="red" />
+                    <entry key="connections" type="table">
+                        <entry index="1" type="table">
+                            <entry key="from" type="number" value="2" />
+                            <entry key="to" type="number" value="1" />
+                        </entry>
+                        <entry index="2" type="table">
+                            <entry key="from" type="number" value="4" />
+                            <entry key="to" type="number" value="3" />
+                        </entry>
+                        <entry index="3" type="table">
+                            <entry key="from" type="number" value="6" />
+                            <entry key="to" type="number" value="5" />
+                        </entry>
+                        <entry index="4" type="table">
+                            <entry key="from" type="number" value="8" />
+                            <entry key="to" type="number" value="7" />
+                        </entry>
+                        <entry index="5" type="table">
+                            <entry key="from" type="number" value="10" />
+                            <entry key="to" type="number" value="9" />
+                        </entry>
+                    </entry>
+                    <entry key="cycle_active_amount" type="number" value="1" />
+                    <entry key="cycle_interval" type="number" value="0" />
+                    <entry key="cycle_random" type="boolean" value="false" />
+                    <entry key="cycle_type" type="string" value="flow" />
+                    <entry key="enabled" type="boolean" value="false" />
+                    <entry key="execute_on_startup" type="boolean" value="false" />
+                    <entry key="instigator" type="string" value="player" />
+                    <entry key="interval" type="number" value="0.1" />
+                    <entry key="on_executed" type="table">
+                        <entry index="1" type="table"><entry key="alternative" type="string" value="enter" /><entry key="delay" type="number" value="0" /><entry key="id" type="number" value="100855" /></entry></entry>
+                    <entry key="points" type="table">
+                        <entry index="1" type="table">
+                            <entry key="pos" type="vector3" value="-126 1912.8 -640.029" />
+                            <entry key="rot" type="quaternion" value="-0.0000000192655 -0.0000000192655 -0.707106 -0.707107" />
+                        </entry>
+                        <entry index="2" type="table">
+                            <entry key="pos" type="vector3" value="-474 1912.54 -639.432" />
+                            <entry key="rot" type="quaternion" value="0.0000000192655 -0.0000000192655 0.707107 -0.707106" />
+                        </entry>
+                        <entry index="3" type="table">
+                            <entry key="pos" type="vector3" value="-126 1913.01 -590.418" />
+                            <entry key="rot" type="quaternion" value="-0.0000000192655 -0.0000000192655 -0.707106 -0.707107" />
+                        </entry>
+                        <entry index="4" type="table">
+                            <entry key="pos" type="vector3" value="-474 1912.52 -590.277" />
+                            <entry key="rot" type="quaternion" value="0.0000000192655 -0.0000000192655 0.707107 -0.707106" />
+                        </entry>
+                        <entry index="5" type="table">
+                            <entry key="pos" type="vector3" value="-126 1913.02 -546.338" />
+                            <entry key="rot" type="quaternion" value="-0.0000000192655 -0.0000000192655 -0.707106 -0.707107" />
+                        </entry>
+                        <entry index="6" type="table">
+                            <entry key="pos" type="vector3" value="-474 1912.21 -546.522" />
+                            <entry key="rot" type="quaternion" value="0.0000000192655 -0.0000000192655 0.707107 -0.707106" />
+                        </entry>
+                        <entry index="7" type="table">
+                            <entry key="pos" type="vector3" value="-126 1912.86 -500.682" />
+                            <entry key="rot" type="quaternion" value="-0.0000000192655 -0.0000000192655 -0.707106 -0.707107" />
+                        </entry>
+                        <entry index="8" type="table">
+                            <entry key="pos" type="vector3" value="-474 1912.07 -500.543" />
+                            <entry key="rot" type="quaternion" value="0.0000000192655 -0.0000000192655 0.707107 -0.707106" />
+                        </entry>
+                        <entry index="9" type="table">
+                            <entry key="pos" type="vector3" value="-474 1912.88 -455.862" />
+                            <entry key="rot" type="quaternion" value="0.0000000192655 -0.0000000192655 0.707107 -0.707106" />
+                        </entry>
+                        <entry index="10" type="table">
+                            <entry key="pos" type="vector3" value="-126 1912.96 -456.307" />
+                            <entry key="rot" type="quaternion" value="-0.0000000192655 -0.0000000192655 -0.707106 -0.707107" />
+                        </entry>
+                    </entry>
+                    <entry key="skip_dummies" type="boolean" value="false" />
+                    <entry key="trigger_times" type="number" value="1" />
+                    <entry key="visual_only" type="boolean" value="false" />
+                </entry>
+            </entry>
+            </entry><entry key="instances" type="table" /></entry></generic_scriptdata>

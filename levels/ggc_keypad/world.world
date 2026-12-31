@@ -1,0 +1,2678 @@
+<generic_scriptdata type="table">
+    <entry key="ai" type="table">
+        <entry index="1" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_before_casino" />
+                <entry key="position" type="vector3" value="500 -13050 -375" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="1" />
+            </entry>
+        </entry>
+        <entry index="2" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_entrance" />
+                <entry key="position" type="vector3" value="-225 -7950 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="2" />
+            </entry>
+        </entry>
+        <entry index="3" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_before_casino001" />
+                <entry key="position" type="vector3" value="-2225 -13050 -375" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="3" />
+            </entry>
+        </entry>
+        <entry index="4" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_before_casino002" />
+                <entry key="position" type="vector3" value="2950 -13050 -375" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="4" />
+            </entry>
+        </entry>
+        <entry index="5" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_parking_right" />
+                <entry key="position" type="vector3" value="2450 -10500 -375" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="5" />
+            </entry>
+        </entry>
+        <entry index="6" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_parking_left" />
+                <entry key="position" type="vector3" value="-2200 -10500 -375" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="6" />
+            </entry>
+        </entry>
+        <entry index="7" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_stairs_center" />
+                <entry key="position" type="vector3" value="-50 -9375 -150" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="7" />
+            </entry>
+        </entry>
+        <entry index="8" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_stairs_left" />
+                <entry key="position" type="vector3" value="-725 -9375 -150" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="8" />
+            </entry>
+        </entry>
+        <entry index="9" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_stairs_right" />
+                <entry key="position" type="vector3" value="800 -9375 -150" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="9" />
+            </entry>
+        </entry>
+        <entry index="10" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_smoking_area_01" />
+                <entry key="position" type="vector3" value="1876 -7694 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="10" />
+            </entry>
+        </entry>
+        <entry index="11" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_smoking_area_02" />
+                <entry key="position" type="vector3" value="2458 -5488 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="11" />
+            </entry>
+        </entry>
+        <entry index="12" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_smoking_area_03" />
+                <entry key="position" type="vector3" value="3458 -4438 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="12" />
+            </entry>
+        </entry>
+        <entry index="13" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_smoking_area_04" />
+                <entry key="position" type="vector3" value="3458 -2538 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="13" />
+            </entry>
+        </entry>
+        <entry index="14" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_smoking_area_05" />
+                <entry key="position" type="vector3" value="3858 -1313 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="14" />
+            </entry>
+        </entry>
+        <entry index="15" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_female_toilet" />
+                <entry key="position" type="vector3" value="2329 -1313 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="15" />
+            </entry>
+        </entry>
+        <entry index="16" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_vip_room" />
+                <entry key="position" type="vector3" value="2360 -3804 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="16" />
+            </entry>
+        </entry>
+        <entry index="17" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_right_01" />
+                <entry key="position" type="vector3" value="4163 -7433 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="17" />
+            </entry>
+        </entry>
+        <entry index="18" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_right_02" />
+                <entry key="position" type="vector3" value="4163 -6104 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="18" />
+            </entry>
+        </entry>
+        <entry index="19" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_right_03" />
+                <entry key="position" type="vector3" value="4163 -3840 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="19" />
+            </entry>
+        </entry>
+        <entry index="20" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_right_04" />
+                <entry key="position" type="vector3" value="4163 -419 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="20" />
+            </entry>
+        </entry>
+        <entry index="21" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_left_01" />
+                <entry key="position" type="vector3" value="-3760 -7025 31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="21" />
+            </entry>
+        </entry>
+        <entry index="22" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_left_02" />
+                <entry key="position" type="vector3" value="-4924 -7025 31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="22" />
+            </entry>
+        </entry>
+        <entry index="23" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_left_03" />
+                <entry key="position" type="vector3" value="-5393 -4814 31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="23" />
+            </entry>
+        </entry>
+        <entry index="24" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_left_04" />
+                <entry key="position" type="vector3" value="-5393 -1112 31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="24" />
+            </entry>
+        </entry>
+        <entry index="25" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_outside_casino_left_05" />
+                <entry key="position" type="vector3" value="-4719 -388 31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="25" />
+            </entry>
+        </entry>
+        <entry index="26" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_lobby_left_01" />
+                <entry key="position" type="vector3" value="-497 -6945 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="26" />
+            </entry>
+        </entry>
+        <entry index="27" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_lobby_left_02" />
+                <entry key="position" type="vector3" value="-893 -6042 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="27" />
+            </entry>
+        </entry>
+        <entry index="28" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_lobby_right_02" />
+                <entry key="position" type="vector3" value="836 -6147 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="28" />
+            </entry>
+        </entry>
+        <entry index="29" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_lobby_right_01" />
+                <entry key="position" type="vector3" value="836 -6842 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="29" />
+            </entry>
+        </entry>
+        <entry index="30" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_bar" />
+                <entry key="position" type="vector3" value="1075 -4225 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="30" />
+            </entry>
+        </entry>
+        <entry index="31" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_reception_01" />
+                <entry key="position" type="vector3" value="-32 -4799 10" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="31" />
+            </entry>
+        </entry>
+        <entry index="32" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_reception_02" />
+                <entry key="position" type="vector3" value="-25 -5500 5" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="32" />
+            </entry>
+        </entry>
+        <entry index="33" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_reception_03" />
+                <entry key="position" type="vector3" value="-678 -4728 10" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="33" />
+            </entry>
+        </entry>
+        <entry index="34" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_reception_04" />
+                <entry key="position" type="vector3" value="710 -4728 10" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="34" />
+            </entry>
+        </entry>
+        <entry index="35" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_male_toilet" />
+                <entry key="position" type="vector3" value="-2303 -1362 3" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="35" />
+            </entry>
+        </entry>
+        <entry index="36" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_01" />
+                <entry key="position" type="vector3" value="-2027 -7451 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="36" />
+            </entry>
+        </entry>
+        <entry index="37" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_02" />
+                <entry key="position" type="vector3" value="-4070 -3371 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="37" />
+            </entry>
+        </entry>
+        <entry index="38" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_03" />
+                <entry key="position" type="vector3" value="-3674 -1451 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="38" />
+            </entry>
+        </entry>
+        <entry index="39" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_terrace_left" />
+                <entry key="position" type="vector3" value="-2100 -1675 625" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="39" />
+            </entry>
+        </entry>
+        <entry index="40" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_terrace_right_01" />
+                <entry key="position" type="vector3" value="2400 -3650 650" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="40" />
+            </entry>
+        </entry>
+        <entry index="41" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_terrace_right_02" />
+                <entry key="position" type="vector3" value="1950 -2450 625" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="41" />
+            </entry>
+        </entry>
+        <entry index="42" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_terrace_right_03" />
+                <entry key="position" type="vector3" value="2579 -1359 625" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="42" />
+            </entry>
+        </entry>
+        <entry index="43" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_gambling_hall" />
+                <entry key="position" type="vector3" value="-225 -2250 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="43" />
+            </entry>
+        </entry>
+        <entry index="44" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_left" />
+                <entry key="position" type="vector3" value="-1310 -2440 528" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="46" />
+            </entry>
+        </entry>
+        <entry index="45" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_right" />
+                <entry key="position" type="vector3" value="1330 -2440 528" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="47" />
+            </entry>
+        </entry>
+        <entry index="46" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_money_counting_room" />
+                <entry key="position" type="vector3" value="0 2525 103" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="48" />
+            </entry>
+        </entry>
+        <entry index="47" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_roof_left" />
+                <entry key="position" type="vector3" value="-1543 -2643 1136" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="49" />
+            </entry>
+        </entry>
+        <entry index="48" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_roof_right" />
+                <entry key="position" type="vector3" value="1690 -2643 1136" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="50" />
+            </entry>
+        </entry>
+        <entry index="49" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_security_room" />
+                <entry key="position" type="vector3" value="-38 914 118" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="52" />
+            </entry>
+        </entry>
+        <entry index="50" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_security_room_stairs_01" />
+                <entry key="position" type="vector3" value="-176 569 -31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="53" />
+            </entry>
+        </entry>
+        <entry index="51" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_security_room_stairs_02" />
+                <entry key="position" type="vector3" value="254 124 -497" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="54" />
+            </entry>
+        </entry>
+        <entry index="52" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_security_room_stairs_03" />
+                <entry key="position" type="vector3" value="254 -416 -652" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="55" />
+            </entry>
+        </entry>
+        <entry index="53" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_vault_entrance" />
+                <entry key="position" type="vector3" value="-73 -811 -892" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="56" />
+            </entry>
+        </entry>
+        <entry index="54" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_vault_01" />
+                <entry key="position" type="vector3" value="400 -2797 -892" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="57" />
+            </entry>
+        </entry>
+        <entry index="55" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_special_vailt" />
+                <entry key="position" type="vector3" value="-153 -2378 -892" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="58" />
+            </entry>
+        </entry>
+        <entry index="56" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_vault_03" />
+                <entry key="position" type="vector3" value="35 -3220 -869" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="59" />
+            </entry>
+        </entry>
+        <entry index="57" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_vault_04" />
+                <entry key="position" type="vector3" value="35 -3178 -478" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="60" />
+            </entry>
+        </entry>
+        <entry index="58" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_security_checkpoint" />
+                <entry key="position" type="vector3" value="125 1575 100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="61" />
+            </entry>
+        </entry>
+        <entry index="59" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_left_01" />
+                <entry key="position" type="vector3" value="-2191 176 6" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="62" />
+            </entry>
+        </entry>
+        <entry index="60" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_left_02" />
+                <entry key="position" type="vector3" value="-2191 809 104" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="63" />
+            </entry>
+        </entry>
+        <entry index="61" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_left_03" />
+                <entry key="position" type="vector3" value="-1490 934 104" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="64" />
+            </entry>
+        </entry>
+        <entry index="62" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_left_04" />
+                <entry key="position" type="vector3" value="-1083 1469 104" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="65" />
+            </entry>
+        </entry>
+        <entry index="63" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_right_01" />
+                <entry key="position" type="vector3" value="1556 176 6" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="66" />
+            </entry>
+        </entry>
+        <entry index="64" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_right_02" />
+                <entry key="position" type="vector3" value="2177 898 125" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="67" />
+            </entry>
+        </entry>
+        <entry index="65" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_right_03" />
+                <entry key="position" type="vector3" value="1514 898 125" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="68" />
+            </entry>
+        </entry>
+        <entry index="66" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_corridor_right_04" />
+                <entry key="position" type="vector3" value="929 1494 125" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="69" />
+            </entry>
+        </entry>
+        <entry index="67" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_stairway_right_01" />
+                <entry key="position" type="vector3" value="1928 -601 31" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="70" />
+            </entry>
+        </entry>
+        <entry index="68" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_stairway_right_02" />
+                <entry key="position" type="vector3" value="2587 -402 336" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="71" />
+            </entry>
+        </entry>
+        <entry index="69" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_stairway_right_03" />
+                <entry key="position" type="vector3" value="2341 -194 386" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="72" />
+            </entry>
+        </entry>
+        <entry index="70" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_stairway_left_02" />
+                <entry key="position" type="vector3" value="-2510 -402 336" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="73" />
+            </entry>
+        </entry>
+        <entry index="71" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_stairway_left_01" />
+                <entry key="position" type="vector3" value="-2144 -591 177" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="74" />
+            </entry>
+        </entry>
+        <entry index="72" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_first_floor_stairway_left_03" />
+                <entry key="position" type="vector3" value="-2144 -203 463" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="75" />
+            </entry>
+        </entry>
+        <entry index="73" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_01" />
+                <entry key="position" type="vector3" value="-3003 176 6" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="76" />
+            </entry>
+        </entry>
+        <entry index="74" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_02" />
+                <entry key="position" type="vector3" value="-2781 912 118" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="77" />
+            </entry>
+        </entry>
+        <entry index="75" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_03" />
+                <entry key="position" type="vector3" value="-2157 1505 118" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="78" />
+            </entry>
+        </entry>
+        <entry index="76" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_04" />
+                <entry key="position" type="vector3" value="2218 1505 118" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="79" />
+            </entry>
+        </entry>
+        <entry index="77" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_05" />
+                <entry key="position" type="vector3" value="2765 873 118" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="80" />
+            </entry>
+        </entry>
+        <entry index="78" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_06" />
+                <entry key="position" type="vector3" value="3008 227 47" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="81" />
+            </entry>
+        </entry>
+        <entry index="79" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_07" />
+                <entry key="position" type="vector3" value="-1398 2364 619" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="82" />
+            </entry>
+        </entry>
+        <entry index="80" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_08" />
+                <entry key="position" type="vector3" value="1433 2364 619" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="83" />
+            </entry>
+        </entry>
+        <entry index="81" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_09" />
+                <entry key="position" type="vector3" value="1433 -6821 713" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="84" />
+            </entry>
+        </entry>
+        <entry index="82" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_elevator_10" />
+                <entry key="position" type="vector3" value="-1398 -6821 713" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="85" />
+            </entry>
+        </entry>
+        <entry index="83" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_toilet_01" />
+                <entry key="position" type="vector3" value="1893 -5266 708" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="86" />
+            </entry>
+        </entry>
+        <entry index="84" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_toilet_02" />
+                <entry key="position" type="vector3" value="-1821 942 621" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="87" />
+            </entry>
+        </entry>
+        <entry index="85" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_01" />
+                <entry key="position" type="vector3" value="-1369 1077 621" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="88" />
+            </entry>
+        </entry>
+        <entry index="86" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_02" />
+                <entry key="position" type="vector3" value="-673 1645 711" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="89" />
+            </entry>
+        </entry>
+        <entry index="87" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_03" />
+                <entry key="position" type="vector3" value="-72 1424 709" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="90" />
+            </entry>
+        </entry>
+        <entry index="88" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_04" />
+                <entry key="position" type="vector3" value="843 1586 709" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="91" />
+            </entry>
+        </entry>
+        <entry index="89" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_05" />
+                <entry key="position" type="vector3" value="1434 1628 633" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="92" />
+            </entry>
+        </entry>
+        <entry index="90" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_06" />
+                <entry key="position" type="vector3" value="1440 -5817 712" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="93" />
+            </entry>
+        </entry>
+        <entry index="91" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_07" />
+                <entry key="position" type="vector3" value="743 -5961 808" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="94" />
+            </entry>
+        </entry>
+        <entry index="92" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_08" />
+                <entry key="position" type="vector3" value="112 -6118 808" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="95" />
+            </entry>
+        </entry>
+        <entry index="93" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_09" />
+                <entry key="position" type="vector3" value="-827 -6008 808" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="96" />
+            </entry>
+        </entry>
+        <entry index="94" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_corridor_10" />
+                <entry key="position" type="vector3" value="-1352 -6021 727" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="97" />
+            </entry>
+        </entry>
+        <entry index="95" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_01" />
+                <entry key="position" type="vector3" value="-726 2200 706" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="98" />
+            </entry>
+        </entry>
+        <entry index="96" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_02" />
+                <entry key="position" type="vector3" value="-726 1030 706" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="99" />
+            </entry>
+        </entry>
+        <entry index="97" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_03" />
+                <entry key="position" type="vector3" value="772 2200 706" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100" />
+            </entry>
+        </entry>
+        <entry index="98" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_04" />
+                <entry key="position" type="vector3" value="772 1030 706" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="101" />
+            </entry>
+        </entry>
+        <entry index="99" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_05" />
+                <entry key="position" type="vector3" value="-726 -6526 825" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="102" />
+            </entry>
+        </entry>
+        <entry index="100" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_07" />
+                <entry key="position" type="vector3" value="772 -6526 825" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="103" />
+            </entry>
+        </entry>
+        <entry index="101" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_08" />
+                <entry key="position" type="vector3" value="772 -5356 825" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="104" />
+            </entry>
+        </entry>
+        <entry index="102" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_hotel_room_06" />
+                <entry key="position" type="vector3" value="-726 -5356 825" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="105" />
+            </entry>
+        </entry>
+        <entry index="103" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_002" />
+                <entry key="position" type="vector3" value="3078 2241 -285" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="106" />
+            </entry>
+        </entry>
+        <entry index="104" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_003" />
+                <entry key="position" type="vector3" value="1561 2736 111" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="107" />
+            </entry>
+        </entry>
+        <entry index="105" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_004" />
+                <entry key="position" type="vector3" value="935 2025 111" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="108" />
+            </entry>
+        </entry>
+        <entry index="106" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_005" />
+                <entry key="position" type="vector3" value="-845 2656 -260" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="109" />
+            </entry>
+        </entry>
+        <entry index="107" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_006" />
+                <entry key="position" type="vector3" value="-1463 3004 111" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="110" />
+            </entry>
+        </entry>
+        <entry index="108" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_007" />
+                <entry key="position" type="vector3" value="-1883 2258 111" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="111" />
+            </entry>
+        </entry>
+        <entry index="109" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_008" />
+                <entry key="position" type="vector3" value="-2530 2258 -185" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="44" />
+            </entry>
+        </entry>
+        <entry index="110" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_009" />
+                <entry key="position" type="vector3" value="-2951 2258 -291" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="45" />
+            </entry>
+        </entry>
+        <entry index="111" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_010" />
+                <entry key="position" type="vector3" value="-3557 2258 -291" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="112" />
+            </entry>
+        </entry>
+        <entry index="112" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_011" />
+                <entry key="position" type="vector3" value="-96 2948 -271" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="113" />
+            </entry>
+        </entry>
+        <entry index="113" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_012" />
+                <entry key="position" type="vector3" value="-625 3950 -271" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="114" />
+            </entry>
+        </entry>
+        <entry index="114" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_013" />
+                <entry key="position" type="vector3" value="935 2499 -137" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="115" />
+            </entry>
+        </entry>
+        <entry index="115" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_014" />
+                <entry key="position" type="vector3" value="935 2876 -274" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="116" />
+            </entry>
+        </entry>
+        <entry index="116" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_015" />
+                <entry key="position" type="vector3" value="935 3600 -274" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="117" />
+            </entry>
+        </entry>
+        <entry index="117" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_016" />
+                <entry key="position" type="vector3" value="2997 1440 -284" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="118" />
+            </entry>
+        </entry>
+        <entry index="118" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_017" />
+                <entry key="position" type="vector3" value="3816 2211 -284" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="119" />
+            </entry>
+        </entry>
+        <entry index="119" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_040" />
+                <entry key="position" type="vector3" value="375 -3675 302.5" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="142" />
+            </entry>
+        </entry>
+        <entry index="120" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_041" />
+                <entry key="position" type="vector3" value="775 -3900 235.784" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="143" />
+            </entry>
+        </entry>
+        <entry index="121" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_042" />
+                <entry key="position" type="vector3" value="750 -3500 501.2" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="144" />
+            </entry>
+        </entry>
+        <entry index="122" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_043" />
+                <entry key="position" type="vector3" value="-350 -3700 327.5" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="145" />
+            </entry>
+        </entry>
+        <entry index="123" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_044" />
+                <entry key="position" type="vector3" value="-675 -3900 239.963" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="146" />
+            </entry>
+        </entry>
+        <entry index="124" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_045" />
+                <entry key="position" type="vector3" value="-725 -3500 519.269" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="147" />
+            </entry>
+        </entry>
+        <entry index="125" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_018" />
+                <entry key="position" type="vector3" value="3475 -1400 624.984" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="122" />
+            </entry>
+        </entry>
+        <entry index="126" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_019" />
+                <entry key="position" type="vector3" value="3400 -3825 624.984" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="123" />
+            </entry>
+        </entry>
+        <entry index="127" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_022" />
+                <entry key="position" type="vector3" value="-2700 -2100 624.984" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="126" />
+            </entry>
+        </entry>
+        <entry index="128" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_001" />
+                <entry key="position" type="vector3" value="-1600 -1625 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="153" />
+            </entry>
+        </entry>
+        <entry index="129" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_020" />
+                <entry key="position" type="vector3" value="-750 -225 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="154" />
+            </entry>
+        </entry>
+        <entry index="130" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_021" />
+                <entry key="position" type="vector3" value="1525 -1475 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="155" />
+            </entry>
+        </entry>
+        <entry index="131" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_023" />
+                <entry key="position" type="vector3" value="-1225 -625 650" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="156" />
+            </entry>
+        </entry>
+        <entry index="132" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_024" />
+                <entry key="position" type="vector3" value="1175 -550 650" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="157" />
+            </entry>
+        </entry>
+        <entry index="133" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_025" />
+                <entry key="position" type="vector3" value="1100 -4225 650" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="158" />
+            </entry>
+        </entry>
+        <entry index="134" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_026" />
+                <entry key="position" type="vector3" value="-1225 -3875 650" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="159" />
+            </entry>
+        </entry>
+        <entry index="135" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_002" />
+                <entry key="position" type="vector3" value="-3020 -3246 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="160" />
+            </entry>
+        </entry>
+        <entry index="136" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_003" />
+                <entry key="position" type="vector3" value="-3020 -4896 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="161" />
+            </entry>
+        </entry>
+        <entry index="137" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_004" />
+                <entry key="position" type="vector3" value="-4345 -4896 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="162" />
+            </entry>
+        </entry>
+        <entry index="138" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_005" />
+                <entry key="position" type="vector3" value="-4345 -5946 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="163" />
+            </entry>
+        </entry>
+        <entry index="139" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_pool_area_006" />
+                <entry key="position" type="vector3" value="-3142 -5554 13" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="164" />
+            </entry>
+        </entry>
+        <entry index="140" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_gambling_hall001" />
+                <entry key="position" type="vector3" value="825 -2250 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="165" />
+            </entry>
+        </entry>
+        <entry index="141" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_gambling_hall002" />
+                <entry key="position" type="vector3" value="825 -800 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="166" />
+            </entry>
+        </entry>
+        <entry index="142" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_gambling_hall003" />
+                <entry key="position" type="vector3" value="-850 -800 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="167" />
+            </entry>
+        </entry>
+        <entry index="143" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_casino_parking_center001" />
+                <entry key="position" type="vector3" value="100 -10500 -375" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="168" />
+            </entry>
+        </entry>
+        <entry index="144" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_vault" />
+                <entry key="position" type="vector3" value="25 -1575 -850" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="184" />
+            </entry>
+        </entry>
+        <entry index="145" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_drill_pos_01" />
+                <entry key="position" type="vector3" value="425 -1970 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="185" />
+            </entry>
+        </entry>
+        <entry index="146" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_drill_pos_02" />
+                <entry key="position" type="vector3" value="425 -2958 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="186" />
+            </entry>
+        </entry>
+        <entry index="147" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_029" />
+                <entry key="position" type="vector3" value="800 -2050 -875" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="189" />
+            </entry>
+        </entry>
+        <entry index="148" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_030" />
+                <entry key="position" type="vector3" value="800 -2600 -875" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="190" />
+            </entry>
+        </entry>
+        <entry index="149" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_031" />
+                <entry key="position" type="vector3" value="825 -3150 -875" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="191" />
+            </entry>
+        </entry>
+        <entry index="150" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_drill_pos_001" />
+                <entry key="position" type="vector3" value="425 -1670 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="198" />
+            </entry>
+        </entry>
+        <entry index="151" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_drill_pos_002" />
+                <entry key="position" type="vector3" value="425 -2658 -100" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="199" />
+            </entry>
+        </entry>
+        <entry index="152" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_027" />
+                <entry key="position" type="vector3" value="950 -225 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="210" />
+            </entry>
+        </entry>
+        <entry index="153" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_028" />
+                <entry key="position" type="vector3" value="-1275 -4050 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="211" />
+            </entry>
+        </entry>
+        <entry index="154" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_032" />
+                <entry key="position" type="vector3" value="50 -3975 25" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="212" />
+            </entry>
+        </entry>
+        <entry index="155" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_033" />
+                <entry key="position" type="vector3" value="250 -5050 802.495" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="213" />
+            </entry>
+        </entry>
+        <entry index="156" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_034" />
+                <entry key="position" type="vector3" value="-200 -5050 802.495" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="214" />
+            </entry>
+        </entry>
+        <entry index="157" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_035" />
+                <entry key="position" type="vector3" value="250 -6900 802.495" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="215" />
+            </entry>
+        </entry>
+        <entry index="158" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_036" />
+                <entry key="position" type="vector3" value="-200 -6900 802.495" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="216" />
+            </entry>
+        </entry>
+        <entry index="159" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_037" />
+                <entry key="position" type="vector3" value="-200 625 800" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="217" />
+            </entry>
+        </entry>
+        <entry index="160" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_038" />
+                <entry key="position" type="vector3" value="250 625 800" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="218" />
+            </entry>
+        </entry>
+        <entry index="161" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_039" />
+                <entry key="position" type="vector3" value="-225 2525 800" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="219" />
+            </entry>
+        </entry>
+        <entry index="162" type="table">
+            <entry key="ai_editor_data" type="table">
+                <entry key="detection_mul" type="number" value="1" />
+                <entry key="location_id" type="string" value="location_unknown" />
+                <entry key="suspicion_mul" type="number" value="1" />
+                <entry key="visibilty_exlude_filter" type="table" />
+                <entry key="visibilty_include_filter" type="table" />
+            </entry>
+            <entry key="unit_data" type="table">
+                <entry key="name" type="string" value="core/units/nav_surface/nav_surface" />
+                <entry key="name_id" type="string" value="nav_surface_046" />
+                <entry key="position" type="vector3" value="250 2550 800" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="220" />
+            </entry>
+        </entry>
+    </entry>
+    <entry key="ai_nav_graphs" type="table">
+        <entry key="file" type="string" value="nav_manager_data" />
+    </entry>
+    <entry key="ai_settings" type="table">
+        <entry key="ai_data" type="table">
+            <entry key="patrol_paths" type="table" />
+        </entry>
+        <entry key="ai_settings" type="table">
+            <entry key="group_state" type="string" value="besiege" />
+        </entry>
+    </entry>
+    <entry key="brush" type="table">
+        <entry key="file" type="string" value="massunit" />
+    </entry>
+    <entry key="environment" type="table">
+        <entry key="cubemap_gizmos" type="table" />
+        <entry key="dome_occ_shapes" type="table" />
+        <entry key="effects" type="table" />
+        <entry key="environment_areas" type="table" />
+        <entry key="environment_values" type="table">
+            <entry key="color_grading" type="string" value="color_payday" />
+            <entry key="dome_occ_resolution" type="number" value="256" />
+            <entry key="environment" type="string" value="environments/casino/env_casino_01" />
+            <entry key="sky_rot" type="number" value="328" />
+        </entry>
+        <entry key="wind" type="table">
+            <entry key="angle" type="number" value="0" />
+            <entry key="angle_var" type="number" value="0" />
+            <entry key="speed" type="number" value="6" />
+            <entry key="speed_variation" type="number" value="1" />
+            <entry key="tilt" type="number" value="-0" />
+            <entry key="tilt_var" type="number" value="0" />
+        </entry>
+    </entry>
+    <entry key="level_settings" type="table">
+        <entry key="settings" type="table" />
+    </entry>
+    <entry key="portal" type="table">
+        <entry key="portals" type="table" />
+        <entry key="unit_groups" type="table">
+            </entry>
+    </entry>
+    <entry key="sounds" type="table">
+        <entry key="file" type="string" value="world_sounds" />
+    </entry>
+    <entry key="world_camera" type="table">
+        <entry key="file" type="string" value="world_cameras" />
+    </entry>
+    <entry key="world_data" type="table">
+        <entry key="continents_file" type="string" value="continents" />
+        <entry key="markers" type="table" />
+        <entry key="max_id" type="number" value="1" />
+        <entry key="values" type="table">
+            <entry key="workviews" type="table">
+                <entry key="EnemiesScript" type="table">
+                    <entry key="position" type="vector3" value="106.185 -10086.9 10918.3" />
+                    <entry key="rotation" type="quaternion" value="0.433791 0.431524 -0.557824 -0.560754" />
+                    <entry key="text" type="string" value="" />
+                </entry>
+                <entry key="LayoutRandomize" type="table">
+                    <entry key="position" type="vector3" value="2401.06 -11679.2 11254" />
+                    <entry key="rotation" type="quaternion" value="0.485055 0.46515 -0.512539 -0.534472" />
+                    <entry key="text" type="string" value="" />
+                </entry>
+                <entry key="ObjectivesScript" type="table">
+                    <entry key="position" type="vector3" value="227.101 -5629.07 10962.9" />
+                    <entry key="rotation" type="quaternion" value="0.404412 0.398108 -0.577629 -0.586776" />
+                    <entry key="text" type="string" value="" />
+                </entry>
+                <entry key="gambler" type="table">
+                    <entry key="position" type="vector3" value="-556.211 -3568.01 9989.84" />
+                    <entry key="rotation" type="quaternion" value="0.364523 0.385136 -0.615749 -0.582793" />
+                    <entry key="text" type="string" value="" />
+                </entry>
+                <entry key="script" type="table">
+                    <entry key="position" type="vector3" value="3625.97 -8616.7 13447.9" />
+                    <entry key="rotation" type="quaternion" value="0.357589 0.353727 -0.607822 -0.614459" />
+                    <entry key="text" type="string" value="" />
+                </entry>
+            </entry>
+        </entry>
+    </entry>
+</generic_scriptdata>

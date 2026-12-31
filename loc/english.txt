@@ -1,0 +1,5 @@
+{
+	"heist_ggc_keypad_name": "Golden Grin Keypad Practice",
+	"heist_ggc_keypad_brief": "Vault keypad drill. Code and times show in chat.\n\nmap by Jayden000001",
+	"": ""
+}

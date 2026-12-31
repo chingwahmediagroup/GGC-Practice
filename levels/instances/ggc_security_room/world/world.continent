@@ -1,0 +1,507 @@
+<generic_scriptdata type="table">
+    <entry key="editor_groups" type="table">
+        </entry>
+    <entry key="statics" type="table">
+        <entry index="1" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_corner_variation_1" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_corner_variation_1_001" />
+                <entry key="position" type="vector3" value="-1237 768 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.00000178814 -1" />
+                <entry key="unit_id" type="number" value="100129" />
+            </entry>
+        </entry>
+        <entry index="2" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_variation_2_001" />
+                <entry key="position" type="vector3" value="-1079 793 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000447035 -1" />
+                <entry key="unit_id" type="number" value="100130" />
+            </entry>
+        </entry>
+        <entry index="3" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_001" />
+                <entry key="position" type="vector3" value="-1250 792 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000268221 -1" />
+                <entry key="unit_id" type="number" value="100271" />
+            </entry>
+        </entry>
+        <entry index="4" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="state_on" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_monitor_hanging_02" />
+                <entry key="name_id" type="string" value="gen_prop_security_monitor_hanging_02_004" />
+                <entry key="position" type="vector3" value="845.275 761.726 725" />
+                <entry key="rotation" type="quaternion" value="0 0 0.522498 -0.85264" />
+                <entry key="unit_id" type="number" value="100204" />
+            </entry>
+        </entry>
+        <entry index="5" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_left" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_left_002" />
+                <entry key="position" type="vector3" value="75 792 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100205" />
+            </entry>
+        </entry>
+        <entry index="6" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_002" />
+                <entry key="position" type="vector3" value="475 792 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100206" />
+            </entry>
+        </entry>
+        <entry index="7" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_corner" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_corner_003" />
+                <entry key="position" type="vector3" value="675 392 406" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.000000701347" />
+                <entry key="unit_id" type="number" value="100207" />
+            </entry>
+        </entry>
+        <entry index="8" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_right" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_right_002" />
+                <entry key="position" type="vector3" value="675 392 406" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.000000701347" />
+                <entry key="unit_id" type="number" value="100208" />
+            </entry>
+        </entry>
+        <entry index="9" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_corner" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_corner_004" />
+                <entry key="position" type="vector3" value="875 592 406" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100275" />
+            </entry>
+        </entry>
+        <entry index="10" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_corner_variation_1" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_corner_variation_1_002" />
+                <entry key="position" type="vector3" value="846 593.001 406" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100277" />
+            </entry>
+        </entry>
+        <entry index="11" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_corner_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_corner_variation_2_002" />
+                <entry key="position" type="vector3" value="646.001 393 406" />
+                <entry key="rotation" type="quaternion" value="0 0 1 -0.000000923872" />
+                <entry key="unit_id" type="number" value="100278" />
+            </entry>
+        </entry>
+        <entry index="12" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_variation_2_002" />
+                <entry key="position" type="vector3" value="446 793 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000923872 -1" />
+                <entry key="unit_id" type="number" value="100279" />
+            </entry>
+        </entry>
+        <entry index="13" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_variation_2_003" />
+                <entry key="position" type="vector3" value="271 793 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000923872 -1" />
+                <entry key="unit_id" type="number" value="100280" />
+            </entry>
+        </entry>
+        <entry index="14" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_003" />
+                <entry key="position" type="vector3" value="275 792 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100281" />
+            </entry>
+        </entry>
+        <entry index="15" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_004" />
+                <entry key="position" type="vector3" value="75 792 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000745058 -1" />
+                <entry key="unit_id" type="number" value="100282" />
+            </entry>
+        </entry>
+        <entry index="16" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_variation_2_004" />
+                <entry key="position" type="vector3" value="46 793 406" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000923872 -1" />
+                <entry key="unit_id" type="number" value="100283" />
+            </entry>
+        </entry>
+        <entry index="17" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_right" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_right_001" />
+                <entry key="position" type="vector3" value="-650 792 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000625849 -1" />
+                <entry key="unit_id" type="number" value="100131" />
+            </entry>
+        </entry>
+        <entry index="18" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_left" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_left_001" />
+                <entry key="position" type="vector3" value="-1450 -8 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707108 -0.707106" />
+                <entry key="unit_id" type="number" value="100132" />
+            </entry>
+        </entry>
+        <entry index="19" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_corner" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_corner_002" />
+                <entry key="position" type="vector3" value="-1250 792 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.0000012517 -1" />
+                <entry key="unit_id" type="number" value="100269" />
+            </entry>
+        </entry>
+        <entry index="20" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_005" />
+                <entry key="position" type="vector3" value="-1050 792 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000268221 -1" />
+                <entry key="unit_id" type="number" value="100270" />
+            </entry>
+        </entry>
+        <entry index="21" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_006" />
+                <entry key="position" type="vector3" value="-850 792 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000268221 -1" />
+                <entry key="unit_id" type="number" value="100284" />
+            </entry>
+        </entry>
+        <entry index="22" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_variation_2_005" />
+                <entry key="position" type="vector3" value="-829 793 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.000000447035 -1" />
+                <entry key="unit_id" type="number" value="100285" />
+            </entry>
+        </entry>
+        <entry index="23" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_monitor_hanging_02" />
+                <entry key="name_id" type="string" value="gen_prop_security_monitor_hanging_02_005" />
+                <entry key="position" type="vector3" value="-591.003 798.111 700" />
+                <entry key="rotation" type="quaternion" value="0 0 0.199368 -0.979925" />
+                <entry key="unit_id" type="number" value="100287" />
+            </entry>
+        </entry>
+        <entry index="24" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/payday2/props/bnk_prop_security_keybox/bnk_prop_security_keybox" />
+                <entry key="name_id" type="string" value="keybox" />
+                <entry key="position" type="vector3" value="-300 800 500" />
+                <entry key="rotation" type="quaternion" value="0.0000000948304 0.000000263418 -0.000000268221 -1" />
+                <entry key="unit_id" type="number" value="100298" />
+            </entry>
+        </entry>
+        <entry index="25" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_nav_blocker/dev_nav_blocker_1x3m" />
+                <entry key="name_id" type="string" value="dev_nav_blocker_1x3m_001" />
+                <entry key="position" type="vector3" value="-500 -375 300" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100510" />
+            </entry>
+        </entry>
+        <entry index="26" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_nav_blocker/dev_nav_blocker_1x3m" />
+                <entry key="name_id" type="string" value="dev_nav_blocker_1x3m_002" />
+                <entry key="position" type="vector3" value="-200 -375 300" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100511" />
+            </entry>
+        </entry>
+        <entry index="27" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="disable_shadows" type="boolean" value="true" />
+                <entry key="hide_on_projection_light" type="boolean" value="true" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_int_plant_tall/cas_prop_int_plant_tall" />
+                <entry key="name_id" type="string" value="cas_prop_int_plant_tall_001" />
+                <entry key="position" type="vector3" value="-252 685 -300" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100469" />
+            </entry>
+        </entry>
+        <entry index="28" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="disable_interaction" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_vent/cas_prop_vent_shaft" />
+                <entry key="name_id" type="string" value="cas_prop_vent_shaft_004" />
+                <entry key="position" type="vector3" value="866 -210.001 361" />
+                <entry key="rotation" type="quaternion" value="0.382682 0.92388 -0.000000330574 -0.000000330811" />
+                <entry key="unit_id" type="number" value="100380" />
+            </entry>
+        </entry>
+        <entry index="29" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="disable_interaction" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_vent/cas_prop_vent_shaft" />
+                <entry key="name_id" type="string" value="cas_prop_vent_shaft_005" />
+                <entry key="position" type="vector3" value="-1475 -188.001 450" />
+                <entry key="rotation" type="quaternion" value="1 0.00000089407 0.000000179124 -0.000000432006" />
+                <entry key="unit_id" type="number" value="100267" />
+            </entry>
+        </entry>
+        <entry index="30" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="state_on" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_monitor_hanging_02" />
+                <entry key="name_id" type="string" value="gen_prop_security_monitor_hanging_02_007" />
+                <entry key="position" type="vector3" value="-1458 746.111 700" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.551937 -0.833886" />
+                <entry key="unit_id" type="number" value="100238" />
+            </entry>
+        </entry>
+        <entry index="31" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/csgo_models/props_bank/construction_lift_cs" />
+                <entry key="name_id" type="string" value="construction_lift_cs_001" />
+                <entry key="position" type="vector3" value="150 1583 -697.5" />
+                <entry key="rotation" type="quaternion" value="0 0 0 -1" />
+                <entry key="unit_id" type="number" value="100239" />
+            </entry>
+        </entry>
+        <entry index="32" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_007" />
+                <entry key="position" type="vector3" value="-1450 392 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707108 -0.707106" />
+                <entry key="unit_id" type="number" value="100337" />
+            </entry>
+        </entry>
+        <entry index="33" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_008" />
+                <entry key="position" type="vector3" value="-1450 192 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707108 -0.707106" />
+                <entry key="unit_id" type="number" value="100341" />
+            </entry>
+        </entry>
+        <entry index="34" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_009" />
+                <entry key="position" type="vector3" value="-1450 -8 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707108 -0.707106" />
+                <entry key="unit_id" type="number" value="100342" />
+            </entry>
+        </entry>
+        <entry index="35" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc2/props/gen_prop_security_console/gen_prop_security_console_straight_variation_2" />
+                <entry key="name_id" type="string" value="gen_prop_security_console_straight_variation_2_006" />
+                <entry key="position" type="vector3" value="-1454 68 400" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707106" />
+                <entry key="unit_id" type="number" value="100268" />
+            </entry>
+        </entry>
+        <entry index="36" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_bag_collision/dev_bag_collision_8x3m" />
+                <entry key="name_id" type="string" value="dev_bag_collision_8x3m_001" />
+                <entry key="position" type="vector3" value="-600 799.999 400" />
+                <entry key="rotation" type="quaternion" value="-0.0000000298023 0.0000000596047 -0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100428" />
+            </entry>
+        </entry>
+        <entry index="37" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/dev_tools/level_tools/dev_bag_collision/dev_bag_collision_8x3m" />
+                <entry key="name_id" type="string" value="dev_bag_collision_8x3m_002" />
+                <entry key="position" type="vector3" value="800 799.999 400" />
+                <entry key="rotation" type="quaternion" value="-0.0000000298023 0.0000000596047 -0.707106 -0.707107" />
+                <entry key="unit_id" type="number" value="100429" />
+            </entry>
+        </entry>
+        <entry index="38" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/environment/cas_int/cas_security_window_8m/cas_security_window_8m" />
+                <entry key="name_id" type="string" value="cas_security_window_8m_001" />
+                <entry key="position" type="vector3" value="-625 -333 300" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707106" />
+                <entry key="unit_id" type="number" value="100430" />
+            </entry>
+        </entry>
+        <entry index="39" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/environment/cas_int/cas_security_window_8m/cas_security_window_8m" />
+                <entry key="name_id" type="string" value="cas_security_window_8m_002" />
+                <entry key="position" type="vector3" value="800 -338 350" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707106" />
+                <entry key="unit_id" type="number" value="100431" />
+            </entry>
+        </entry>
+        <entry index="40" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/payday2/props/com_prop_vent_ceiling/com_prop_vent_ceiling" />
+                <entry key="name_id" type="string" value="com_prop_vent_ceiling_005" />
+                <entry key="position" type="vector3" value="-600 725 0" />
+                <entry key="rotation" type="quaternion" value="-0.00000000000000355271 -0.00000000000000355271 1 -0.000000417233" />
+                <entry key="unit_id" type="number" value="100432" />
+            </entry>
+        </entry>
+        <entry index="41" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/payday2/props/com_prop_vent_ceiling/com_prop_vent_ceiling" />
+                <entry key="name_id" type="string" value="com_prop_vent_ceiling_003" />
+                <entry key="position" type="vector3" value="-600 400 0" />
+                <entry key="rotation" type="quaternion" value="-0.00000000000000355271 -0.00000000000000355271 1 -0.000000417233" />
+                <entry key="unit_id" type="number" value="100433" />
+            </entry>
+        </entry>
+        <entry index="42" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_cargo_lift/cas_prop_cargo_lift" />
+                <entry key="name_id" type="string" value="cas_prop_cargo_lift_001" />
+                <entry key="position" type="vector3" value="-302 390 -697.5" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100436" />
+            </entry>
+        </entry>
+        <entry index="43" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_vault_button/cas_prop_vault_button" />
+                <entry key="name_id" type="string" value="cas_prop_vault_button_001" />
+                <entry key="position" type="vector3" value="-475 300 379.549" />
+                <entry key="rotation" type="quaternion" value="-0.5 -0.5 0.5 -0.5" />
+                <entry key="unit_id" type="number" value="100440" />
+            </entry>
+        </entry>
+        <entry index="44" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_vault_button/cas_prop_vault_button" />
+                <entry key="name_id" type="string" value="cas_prop_vault_button_002" />
+                <entry key="position" type="vector3" value="-400 635 -570.423" />
+                <entry key="rotation" type="quaternion" value="-0.00000107474 -0.707107 -0.000000000000401944 -0.707107" />
+                <entry key="unit_id" type="number" value="100441" />
+            </entry>
+        </entry>
+        <entry index="45" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="enable_interaction" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_int_keyboard/cas_int_keyboard" />
+                <entry key="name_id" type="string" value="laser_keyboard" />
+                <entry key="position" type="vector3" value="-1368 439 490.181" />
+                <entry key="rotation" type="quaternion" value="0 0 -0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100465" />
+            </entry>
+        </entry>
+        <entry index="46" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="mesh_variation" type="string" value="state_interaction_disabled" />
+                <entry key="name" type="string" value="units/payday2/equipment/gen_interactable_hack_computer/gen_interactable_hack_computer_b" />
+                <entry key="name_id" type="string" value="laser_display" />
+                <entry key="position" type="vector3" value="-1395 439 489.181" />
+                <entry key="rotation" type="quaternion" value="0 0 0.707107 -0.707107" />
+                <entry key="unit_id" type="number" value="100472" />
+            </entry>
+        </entry>
+        <entry index="47" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/architecture/cas_security_room_01/cas_security_room_01" />
+                <entry key="name_id" type="string" value="cas_security_room_01_001" />
+                <entry key="position" type="vector3" value="-499.999 2325 -700" />
+                <entry key="rotation" type="quaternion" value="-0.707107 0.000000485566 0.000000524097 -0.707107" />
+                <entry key="unit_id" type="number" value="100481" />
+            </entry>
+        </entry>
+        <entry index="48" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_security_room_01_railing/cas_prop_security_room_01_railing" />
+                <entry key="name_id" type="string" value="cas_prop_security_room_01_railing_001" />
+                <entry key="position" type="vector3" value="-499.999 2325 -700" />
+                <entry key="rotation" type="quaternion" value="-0.707107 0.000000485566 0.000000524097 -0.707107" />
+                <entry key="unit_id" type="number" value="100043" />
+            </entry>
+        </entry>
+        <entry index="49" type="table">
+            <entry key="unit_data" type="table">
+                <entry key="continent" type="string" value="world" />
+                <entry key="name" type="string" value="units/pd2_dlc_casino/props/cas_prop_security_room_01_wall/cas_prop_security_room_01_wall" />
+                <entry key="name_id" type="string" value="cas_prop_security_room_01_wall_001" />
+                <entry key="position" type="vector3" value="-500 2325 -700" />
+                <entry key="rotation" type="quaternion" value="-0.707107 0.000000485566 0.000000524097 -0.707107" />
+                <entry key="unit_id" type="number" value="100003" />
+            </entry>
+        </entry>
+        </entry>
+    <entry key="values" type="table">
+        <entry key="workviews" type="table" />
+    </entry>
+</generic_scriptdata>
