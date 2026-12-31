@@ -1,5 +1,5 @@
 {
-	"heist_ggc_keypad_name": "Golden Grin Keypad Practice",
-	"heist_ggc_keypad_brief": "Vault keypad drill. Code and times show in chat.\n\nmap by Jayden000001",
-	"": ""
+	"heist_ggc_keypad_name" : "Golden Grin Keypad Practice",
+	"heist_ggc_keypad_brief" : "Vault keypad drill. Code and times show in chat.\n\nRed movement practice: the locker-room TP buttons take you into a full copy of the casino to run red's route.\n\nECM downtime practice: the ECM button drops a 5 s ECM; place yours at 0.9-0.99 s left for a 0.01-0.10 s downtime.\n\nmap by Jayden000001",
+	"" : ""
 }
