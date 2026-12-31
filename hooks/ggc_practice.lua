@@ -670,6 +670,43 @@ end)
 Hooks:PostHook(base, "on_executed", "GGCPractice_deployables_install", function(self)
 	hook_deployables()
 end)
+
+-- Spawn health (Jayden 2026-12-30): "set the hp to 110 when you spawn in to the map, make it bypass frenzy and frenzy
+-- ace if possible". 110 is the HUD and wiki scale, 11 in the game's own units. PlayerDamage:set_health caps health at
+-- the max times _max_health_reduction (Frenzy's 30%), so the value is written straight into _health the way set_health
+-- stores it, then shown with set_health's own two calls. 1 s after every spawn of the local player in this map, so the
+-- loadout's own health setup has run first. Heals after that follow the game's rules.
+local SPAWN_HEALTH = 11
+local function set_spawn_health()
+	local unit = managers.player and managers.player:player_unit()
+	local dmg = unit and alive(unit) and unit:character_damage()
+	if not (dmg and dmg.get_real_health) then
+		log("[GGC] spawn health: no player damage extension, health left as it is")
+		return
+	end
+	local before = dmg:get_real_health()
+	dmg._health = Application:digest_value(SPAWN_HEALTH, true)
+	if dmg._send_set_health then
+		dmg:_send_set_health()
+	end
+	if dmg._set_health_effect then
+		dmg:_set_health_effect()
+	end
+	log(string.format("[GGC] spawn health: %.1f -> %.1f on the HUD scale (max %.1f, Frenzy cap factor %s)",
+		before * 10, dmg:get_real_health() * 10, dmg:_max_health() * 10, tostring(dmg._max_health_reduction)))
+end
+if PlayerManager and type(PlayerManager.spawned_player) == "function" then
+	Hooks:PostHook(PlayerManager, "spawned_player", "GGCPractice_spawn_health", function(self, id, unit)
+		if id == 1 and unit and alive(unit) and in_this_level() then
+			DelayedCalls:Add("GGCPracticeSpawnHealth", 1, function()
+				local ok, err = pcall(set_spawn_health)
+				if not ok then
+					log("[GGC] spawn health failed: " .. tostring(err))
+				end
+			end)
+		end
+	end)
+end
 -- Guitar case to security door (point 346, Jayden 2026-11-27), default map only. The floor button by the map spawn
 -- teleports onto the spot next to the chosen guitar case in the copy and puts the player in civilian mode, the real
 -- Golden Grin start state; the case shows closed with its gear (the loot) inside, and the copy's security room door
