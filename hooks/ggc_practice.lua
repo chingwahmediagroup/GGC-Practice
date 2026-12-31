@@ -674,8 +674,10 @@ end)
 -- Spawn health (Jayden 2026-12-30): "set the hp to 110 when you spawn in to the map, make it bypass frenzy and frenzy
 -- ace if possible". 110 is the HUD and wiki scale, 11 in the game's own units. PlayerDamage:set_health caps health at
 -- the max times _max_health_reduction (Frenzy's 30%), so the value is written straight into _health the way set_health
--- stores it, then shown with set_health's own two calls. 1 s after every spawn of the local player in this map, so the
--- loadout's own health setup has run first. Heals after that follow the game's rules.
+-- stores it, then sent to the other players (_send_set_health), the screen effect (_set_health_effect) and the HUD's
+-- health ring (managers.hud:set_player_health, as PlayerDamage itself does after damage; without it the ring stayed full
+-- at 110, Jayden 2026-12-30). 1 s after every spawn of the local player in this map, so the loadout's own health setup
+-- has run first. Heals after that follow the game's rules.
 local SPAWN_HEALTH = 11
 local function set_spawn_health()
 	local unit = managers.player and managers.player:player_unit()
@@ -691,6 +693,13 @@ local function set_spawn_health()
 	end
 	if dmg._set_health_effect then
 		dmg:_set_health_effect()
+	end
+	if managers.hud and managers.hud.set_player_health then
+		managers.hud:set_player_health({
+			current = dmg:get_real_health(),
+			total = dmg:_max_health(),
+			revives = Application:digest_value(dmg._revives, false)
+		})
 	end
 	log(string.format("[GGC] spawn health: %.1f -> %.1f on the HUD scale (max %.1f, Frenzy cap factor %s)",
 		before * 10, dmg:get_real_health() * 10, dmg:_max_health() * 10, tostring(dmg._max_health_reduction)))
