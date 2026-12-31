@@ -607,7 +607,7 @@ local function on_element(name, element)
 			-- 2026-11-15 (Jayden): a penalty for ping and blue's reaction time came off the top; 0 s since 2026-12-30.
 			local revive = 3 + 4 - code_t - 0
 			if revive > 0 then
-				say(string.format("this keypad attempt could allow for a %.2fs revive", math.floor(revive * 100 + 0.000001) / 100))
+				say(string.format("this code allows for a %.2fs revive assuming an instant reaction from blue with no ping.", math.floor(revive * 100 + 0.000001) / 100))
 			else
 				say(string.format("this keypad attempt took %.2fs, too slow for a revive during the hack", code_t))
 			end
